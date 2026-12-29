@@ -33,7 +33,7 @@ Together, they provide a basis for transparent, evidence-informed matching betwe
 
 | Document | Version | Status |
 |---|---|---|
-| [ARPI Concept and Architecture Draft](ARPI-Concept-and-Architecture-Draft-v0.1.md) | 0.1 | Initial Draft — Open for Discussion |
+| [ARPI Concept and Architecture Draft](ARPI-Concept-and-Architecture-Draft-v0.2.md) | 0.2 | Initial Draft — Open for Discussion |
 
 ## Development Status
 
